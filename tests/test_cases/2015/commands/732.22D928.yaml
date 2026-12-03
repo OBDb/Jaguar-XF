@@ -1,0 +1,8 @@
+command_id: 732.22D928
+test_cases:
+- expected_values:
+    XF_PARKED: 0
+  response: 73A0462D92800
+- expected_values:
+    XF_PARKED: 1
+  response: 73A0462D92803
