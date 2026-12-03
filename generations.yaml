@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/Jaguar_XF"
+
+generations:
+  - name: "First Generation (X250)"
+    start_year: 2008
+    end_year: 2015
+    description: "Executive sedan and Sportbrake with V6 and V8 gasoline, 2.0 L Si4 turbo, and 2.2 L and 3.0 L diesel engines."
+  - name: "Second Generation (X260)"
+    start_year: 2016
+    end_year: 2024
+    description: "Executive sedan and Sportbrake on the aluminium iQ[Al] platform shared with the XE and F-PACE, with Ingenium four-cylinder and V6 engines."

@@ -1,0 +1,8 @@
+command_id: 751.759.222079
+test_cases:
+- expected_values:
+    XF_TP_RL: 0
+  response: '759056220790000'
+- expected_values:
+    XF_TP_RL: 3.45996
+  response: 7590562207900FC

@@ -1,0 +1,8 @@
+command_id: '733.229924'
+test_cases:
+- expected_values:
+    XF_AAT: -19.5
+  response: 73B0462992429
+- expected_values:
+    XF_AAT: 19
+  response: 73B0462992476
