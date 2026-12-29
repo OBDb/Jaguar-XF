@@ -1,0 +1,8 @@
+command_id: 7E1.221E69
+test_cases:
+- expected_values:
+    XF_ATF_T: 53
+  response: '7E9 04 62 1E 69 5D '
+- expected_values:
+    XF_ATF_T: 52
+  response: 7E904621E695C

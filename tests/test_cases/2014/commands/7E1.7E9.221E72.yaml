@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.221E72
+test_cases:
+- expected_values:
+    XF_TURBINE_SPD: 1408
+  response: 7E904621E722C
+- expected_values:
+    XF_TURBINE_SPD: 1664
+  response: 7E904621E7234
+- expected_values:
+    XF_TURBINE_SPD: 1728
+  response: 7E904621E7236

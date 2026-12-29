@@ -1,0 +1,5 @@
+command_id: 7E1.221E1F
+test_cases:
+- expected_values:
+    XF_GEAR_ENGAGED: 8
+  response: 7E904621E1F08
