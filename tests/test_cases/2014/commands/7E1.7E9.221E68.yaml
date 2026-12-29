@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.221E68
+test_cases:
+- expected_values:
+    XF_TRANS_OUTPUT_SHFT: 1952
+  response: 7E904621E683D
+- expected_values:
+    XF_TRANS_OUTPUT_SHFT: 2496
+  response: 7E904621E684E
+- expected_values:
+    XF_TRANS_OUTPUT_SHFT: 2592
+  response: 7E904621E6851
